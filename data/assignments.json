@@ -1,0 +1,16 @@
+[
+  {
+    "id": "asg-ex-1",
+    "courseId": "example-1",
+    "title": "Beispiel-Hausaufgabe 1",
+    "deadline": "2026-04-15T23:59:00",
+    "pointsAchieved": null,
+    "pointsMax": 20,
+    "weight": null,
+    "status": "offen",
+    "done": false,
+    "submitted": false,
+    "notes": "",
+    "source": ""
+  }
+]

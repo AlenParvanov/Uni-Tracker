@@ -1,0 +1,32 @@
+[
+  {
+    "id": "rule-example-1",
+    "courseId": "example-1",
+    "totalMax": 100,
+    "grade1Min": 87.5,
+    "grade2Min": 75,
+    "grade3Min": 62.5,
+    "grade4Min": 50,
+    "positiveMin": 50,
+    "description": "Beispiel-Notenskala: 1 ab 87.5%, 2 ab 75%, 3 ab 62.5%, 4 ab 50%.",
+    "knockoutCriteria": [],
+    "retakeRules": "",
+    "source": "Beispiel — bitte aus tatsächlicher Vorbesprechung verifizieren.",
+    "unclear": true
+  },
+  {
+    "id": "rule-example-2",
+    "courseId": "example-2",
+    "totalMax": 100,
+    "grade1Min": 87.5,
+    "grade2Min": 75,
+    "grade3Min": 62.5,
+    "grade4Min": 50,
+    "positiveMin": 50,
+    "description": "",
+    "knockoutCriteria": ["Mindestens 50% in jedem Test"],
+    "retakeRules": "",
+    "source": "",
+    "unclear": true
+  }
+]

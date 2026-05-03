@@ -1,0 +1,20 @@
+[
+  {
+    "id": "test-ex-1",
+    "courseId": "example-1",
+    "title": "Beispiel-Zwischentest",
+    "date": "2026-05-10",
+    "startTime": "14:00",
+    "endTime": "15:30",
+    "pointsAchieved": null,
+    "pointsMax": 40,
+    "weight": null,
+    "retakePossible": true,
+    "retakeDate": "",
+    "registrationRequired": true,
+    "registered": false,
+    "status": "offen",
+    "notes": "",
+    "source": ""
+  }
+]

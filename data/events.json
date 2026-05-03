@@ -1,0 +1,27 @@
+[
+  {
+    "id": "evt-ex-1",
+    "courseId": "example-1",
+    "title": "Vorbesprechung Beispiel-Vorlesung",
+    "date": "2026-03-04",
+    "startTime": "10:00",
+    "endTime": "11:30",
+    "category": "vorlesung",
+    "location": "HS 1",
+    "source": "",
+    "done": false,
+    "notes": ""
+  },
+  {
+    "id": "evt-ex-2",
+    "courseId": "example-1",
+    "title": "Zwischentest",
+    "date": "2026-05-10",
+    "startTime": "14:00",
+    "category": "test",
+    "location": "",
+    "source": "",
+    "done": false,
+    "notes": ""
+  }
+]

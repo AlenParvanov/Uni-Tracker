@@ -1,0 +1,36 @@
+[
+  {
+    "id": "example-1",
+    "lvNumber": "000.001",
+    "name": "Beispiel-Vorlesung",
+    "type": "VU",
+    "ects": 6.0,
+    "ectsUnclear": false,
+    "sws": 4,
+    "status": "offen",
+    "tuwelUrl": "",
+    "tissUrl": "",
+    "attendanceRequired": false,
+    "recorded": "unklar",
+    "notes": "Beispiel-LV — bitte mit eigenen Daten ersetzen.",
+    "source": "",
+    "lastChecked": ""
+  },
+  {
+    "id": "example-2",
+    "lvNumber": "000.002",
+    "name": "Beispiel-Übung",
+    "type": "UE",
+    "ects": 3.0,
+    "ectsUnclear": false,
+    "sws": 2,
+    "status": "offen",
+    "tuwelUrl": "",
+    "tissUrl": "",
+    "attendanceRequired": true,
+    "recorded": "nein",
+    "notes": "",
+    "source": "",
+    "lastChecked": ""
+  }
+]
